@@ -17,5 +17,3 @@ Posilani na server:
 git push
 
 Pridala jsem radek
-
-
