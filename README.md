@@ -16,3 +16,4 @@ git commit -m "Co se zmenilo"
 Posilani na server:
 git push
 
+Pridala jsem radek
