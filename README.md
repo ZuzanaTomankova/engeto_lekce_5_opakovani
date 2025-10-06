@@ -1,7 +1,7 @@
 # engeto_lekce_5_opakovani
 Toto je testovací repozitář v rámci opakovani lekce 5.
 
-Zmena
+Zmena provedena
 
 Prikazi:
 git --version
