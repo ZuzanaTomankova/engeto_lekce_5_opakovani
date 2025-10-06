@@ -7,4 +7,10 @@ git config
 git clone 
 
 Commit:
+git status
+git add .
+git commit -m "Co se zmenilo"
+
+Posilani na server:
+git push
 
